@@ -1,0 +1,28 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 400;
+
+}
+
+.apple{
+    width: 40px;
+
+}
+
+#unique{
+    width:130px;
+
+}
+
+.texttype{
+    margin: 5px 5px 3px;
+}
+
+.texthide{
+    margin: 5px 10px 10px 10px;
+}
+
+.btn{
+    margin-left: 90px;
+}
